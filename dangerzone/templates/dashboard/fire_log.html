@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <title>화재 로그</title>
+
+    <link rel="stylesheet" href="/static/css/fire_log.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>화재 발생 로그</h1>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>번호</th>
+                    <th>드론</th>
+                    <th>발생시간</th>
+                    <th>종류</th>
+                    <th>상세보기</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>1</td>
+                    <td>DR-01</td>
+                    <td>2026-06-25 14:18</td>
+                    <td>FIRE</td>
+                    <td>
+                        <a href="/fire-detail">
+                            보기
+                        </a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>DR-03</td>
+                    <td>2026-06-25 15:20</td>
+                    <td>SMOKE</td>
+                    <td>
+                        <a href="/fire-detail">
+                            보기
+                        </a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>DR-02</td>
+                    <td>2026-06-25 15:55</td>
+                    <td>FIRE</td>
+                    <td>
+                        <a href="/fire-detail">
+                            보기
+                        </a>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+        <div class="btn-box">
+            <a href="/dashboard">
+                관제실로 이동
+            </a>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

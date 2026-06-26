@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <title>화재 상세 정보</title>
+
+    <link rel="stylesheet" href="/static/css/fire_detail.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>화재 상세 정보</h1>
+
+        <div class="detail-box">
+
+            <p>
+                <strong>드론 번호 :</strong>
+                DR-03
+            </p>
+
+            <p>
+                <strong>발생 시간 :</strong>
+                2026-06-25 14:18:47
+            </p>
+
+            <p>
+                <strong>위치 :</strong>
+                강원도 ○○산
+            </p>
+
+            <p>
+                <strong>탐지 종류 :</strong>
+                FIRE
+            </p>
+
+            <p>
+                <strong>신뢰도 :</strong>
+                95%
+            </p>
+
+        </div>
+
+        <div class="image-box">
+
+            <h3>탐지 이미지</h3>
+
+            <img src="/static/img/fire.jpg" alt="화재 이미지">
+
+        </div>
+
+        <div class="button-group">
+
+            <button>
+                Discord 전송
+            </button>
+
+            <button onclick="history.back()">
+                뒤로가기
+            </button>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

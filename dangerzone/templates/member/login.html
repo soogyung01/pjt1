@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+
+    <meta charset="UTF-8">
+
+    {% include 'include/title.html' %}
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/common.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+
+</head>
+<body>
+    
+
+    {% include 'include/header.html' %}
+    {% include 'include/nav.html' %}
+
+    <article>
+        <div class="login-box">
+
+            <h2>SYSTEM LOGIN</h2>
+
+            <form>
+
+                <input type="text" placeholder="ID">
+
+                <input type="password" placeholder="PASSWORD">
+
+                <button>
+                    접속하기
+                </button>
+
+            </form>
+
+            <a href="/signup">회원가입</a>
+
+        </div>
+    </article>
+
+    {% include 'include/footer.html' %}
+
+</body>
+</html>

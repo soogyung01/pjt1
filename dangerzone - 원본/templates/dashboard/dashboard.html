@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>FIRE CONTROL SYSTEM</title>
+    <link rel="stylesheet" href="/static/css/dashboard.css">
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        FIRE CONTROL SYSTEM
+    </div>
+
+    <div class="status">
+
+        <span>🔴 REC</span>
+        <span>🔴 LIVE</span>
+        <span>🟢 HD</span>
+
+    </div>
+
+    <div class="user">
+
+        관리자
+
+        <button>로그아웃</button>
+
+    </div>
+
+</header>
+
+<div class="container">
+
+    <!-- 사이드 메뉴 -->
+
+    <aside>
+
+        <ul>
+
+            <li>대시보드</li>
+
+            <li>드론 관리</li>
+
+            <li>탐지 로그</li>
+
+            <li>알림 설정</li>
+
+            <li>설정</li>
+
+        </ul>
+
+    </aside>
+
+    <!-- 메인 -->
+
+    <main>
+
+        <!-- 드론 영상 -->
+
+        <section class="drone-grid">
+
+            <div class="drone-card">
+                <h3>DRONE 1</h3>
+                <img src="/static/img/drone.jpg">
+            </div>
+
+            <div class="drone-card">
+                <h3>DRONE 2</h3>
+                <img src="/static/img/drone.jpg">
+            </div>
+
+            <div class="drone-card">
+                <h3>DRONE 3</h3>
+                <img src="/static/img/drone.jpg">
+            </div>
+
+            <div class="drone-card">
+                <h3>DRONE 4</h3>
+                <img src="/static/img/drone.jpg">
+            </div>
+
+            <div class="drone-card">
+                <h3>DRONE 5</h3>
+                <img src="/static/img/drone.jpg">
+            </div>
+
+        </section>
+
+        <!-- 로그 -->
+
+        <section class="log-section">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>드론 ID</th>
+                        <th>시간</th>
+                        <th>상태</th>
+                        <th>상세</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>DR-03</td>
+                        <td>14:18:47</td>
+                        <td>FIRE</td>
+                        <td>
+                            <button>상세보기</button>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- 화재 팝업 -->
+
+<div id="fire-popup">
+
+    <div class="popup-box">
+
+        <h1>🚨 산불 발생 감지</h1>
+
+        <p>드론 : DR-03</p>
+
+        <p>위치 : 강원도 산림지역</p>
+
+        <p>시간 : 14:18:47</p>
+
+        <button>확인</button>
+
+        <button>대응조치</button>
+
+    </div>
+
+</div>
+
+<script src="/static/js/popup.js"></script>
+
+</body>
+</html>

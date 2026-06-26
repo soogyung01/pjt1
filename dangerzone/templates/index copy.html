@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+
+    <meta charset="UTF-8">
+
+    {% include 'include/title.html' %}
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/common.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+
+</head>
+<body>
+    
+
+    {% include 'include/header.html' %}
+    <nav>
+        <!-- 변경예정 -->
+    </nav>
+
+    <article>
+        <div class="main-box">
+            
+            <h1>FIRE CONTROL SYSTEM</h1>
+
+            <div class="btn-group">
+
+                <a href="/login">
+
+                    <button>
+                        관제실 로그인
+                    </button>
+
+                </a>
+
+                <a href="/signup">
+
+                    <button>
+                        사용자 등록
+                    </button>
+
+                </a>
+
+            </div>
+
+        </div>
+    </article>
+
+    {% include 'include/footer.html' %}
+
+</body>
+</html>
